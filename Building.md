@@ -11,9 +11,10 @@ Some of this is borrowed from or inspired by [this forum thread](https://archlin
     sudo mv -f android-headers-23/23 /usr/include/android-headers
     rm -rf android-headers_23.orig.tar.gz android-headers-23
     ```
-1. Get libhybris source
+1. Get libhybris source and enter the directory
     ```
     git clone git@github.com:libhybris/libhybris.git
+    cd libhybris/hybris
     ```
 1. Run the auto configuration
     ```
