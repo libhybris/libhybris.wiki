@@ -2,7 +2,7 @@ Some of this is borrowed from or inspired by [this forum thread](https://archlin
 
 1. Install required packages.
     ```
-    sudo apt-get install make automake autoconf libtool
+    sudo apt-get install make automake autoconf libtool pkg-config
     ```
 1. Get Android headers. Download the tar.gz directly from the package repository page, select the correct Android API level (23 in my case for Android 6.0.1) and put the headers in `usr/include/android-headers`.
     ```
