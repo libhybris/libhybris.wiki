@@ -18,7 +18,7 @@ Some of this is borrowed from or inspired by [this forum thread](https://archlin
     ```
 1. Run the auto configuration
     ```
-    sudo ./autoconf --with-android-headers=/usr/include/android-headers --prefix=/opt/libhybris
+    sudo ./autogen.sh --with-android-headers=/usr/include/android-headers --prefix=/opt/libhybris
     ```
 1. Build
     ```
