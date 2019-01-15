@@ -18,11 +18,11 @@ Some of this is borrowed from or inspired by [this forum thread](https://archlin
     ```
 1. Run the auto configuration
     ```
-    sudo ./autogen.sh --with-android-headers=/usr/include/android-headers --prefix=/opt/libhybris
+    ./autogen.sh --with-android-headers=/usr/include/android-headers --prefix=/opt/libhybris
     ```
 1. Build
     ```
-    sudo make
+    make
     ```
 1. Install
     ```
